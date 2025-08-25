@@ -1,0 +1,118 @@
+:root {
+  --primary: #4e937b;
+  --background: #ffffff;
+  --text: #111;
+  --card-bg: #f3f3f3;
+}
+
+[data-theme="dark"] {
+  --primary: #379c4d;
+  --background: #111;
+  --text: #f3f3f3;
+  --card-bg: #222;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  background-color: var(--background);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+header.hero {
+  background-color: var(--primary);
+  color: #fff;
+  padding: 2rem;
+  text-align: center;
+}
+
+.theme-toggle {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: white;
+  transition: transform 0.3s ease;
+}
+
+.theme-toggle:hover {
+  transform: scale(1.2);
+}
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hero-content {
+  margin-top: 2rem;
+}
+
+.cta-btn {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.8rem 1.5rem;
+  background: #fff;
+  color: var(--primary);
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.features, .testimonials, .pricing {
+  padding: 2rem;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.features-grid, .pricing-grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  margin-top: 1rem;
+}
+
+.feature-card, .price-card {
+  background: var(--card-bg);
+  padding: 1.5rem;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.testimonial {
+  background: var(--card-bg);
+  margin: 1rem 0;
+  padding: 1rem;
+  border-radius: 5px;
+}
+
+.price-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0;
+}
+
+.price-card button {
+  padding: 0.5rem 1rem;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+footer.footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: var(--primary);
+  color: white;
+  margin-top: 2rem;
+}
